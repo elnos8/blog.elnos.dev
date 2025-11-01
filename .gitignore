@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+
+# Django
+/staticfiles/
+media/
+.env*
+*.pot
+*.pyc
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Docker
+pgdata_dev/
+*.pid
+
+# OS
+.DS_Store
